@@ -1,5 +1,5 @@
 # Welcome to the More Than Adventure wiki page!
-## Here we will introduce and explain our current and planned features!
+### Here we will introduce and explain our current and planned features!
 
 - `This Wiki is still in very early development, more features and pages will come over time.`
 ***
