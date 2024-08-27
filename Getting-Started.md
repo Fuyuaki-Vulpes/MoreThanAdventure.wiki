@@ -1,0 +1,17 @@
+# Welcome to the More Than Adventure wiki page!
+## Here we will introduce and explain our current and planned features!
+
+- `This Wiki is still in very early development, more features and pages will come over time.`
+***
+
+## Main Pages:
+> * Blocks _`missing link`_
+> * Items _`missing link`_
+> * Animals _`missing link`_
+> * Monsters _`missing link`_
+> * Armor & Tools _`missing link`_
+
+
+## Planned Features:
+> * Core Stones _`missing link`_
+
