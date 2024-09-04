@@ -5,7 +5,7 @@
 ***
 
 ## Main Pages:
-> * Blocks _`missing link`_
+> * [Blocks](https://github.com/Fuyuaki-Vulpes/MoreThanAdventure/wiki/Blocks) 
 > * Items _`missing link`_
 > * Animals _`missing link`_
 > * Monsters _`missing link`_
