@@ -9,6 +9,10 @@
 ## Stone Tiles
 * They get dirtier over time, clean them by right-clicking with a shovel.
 
+
+
+***
+
 # World Gen Blocks
 
 ## Geysers
@@ -28,6 +32,11 @@
 
 ## Grassy Dirt
 * Generates in Forest Biomes.
+
+
+
+
+***
 
 # Functional, Decorative, & Other Blocks
 
