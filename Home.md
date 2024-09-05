@@ -8,7 +8,7 @@
 > * [Blocks](https://github.com/Fuyuaki-Vulpes/MoreThanAdventure/wiki/Blocks) 
 > * Items _`missing link`_
 > * Animals _`missing link`_
-> * Monsters _`missing link`_
+> * [Monster](https://github.com/Fuyuaki-Vulpes/MoreThanAdventure/wiki/Monsters)
 > * Armor & Tools _`missing link`_
 
 
