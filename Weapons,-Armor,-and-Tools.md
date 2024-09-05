@@ -35,7 +35,7 @@
 
 # Temple Angel's Set
 
-###Temple Angel's Bow
+### Temple Angel's Bow
 * A powerful bow with a big zoom in fast long distance shots that cost zero Ammo
 
 ### Temple Angel's Armor Set
