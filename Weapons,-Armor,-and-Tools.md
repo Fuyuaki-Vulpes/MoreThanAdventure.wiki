@@ -15,12 +15,12 @@
 * Having 1 piece of the armor set will give you the effects of heightened Resistance to Damage and Knockback
 * Having a full set will make you an astounding Tank capable of taking anything, but at the cost of some of you Movement Speed
 
-# Royal Knight's set
+# Holy Knight's set
 
-### Royal Knight's Greatsword
+### Holy Knight's Greatsword
 * A Sword with Increased Range, as well as giving you more Experience per kill
 
-### Royal Knight's Armor set
+### Holy Knight's Armor set
 * A single piece will give you minor luck giving you better loot from chests
 * A full set will cause the local Villagers to fall in love with you giving you discounts on trades
 
