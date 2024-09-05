@@ -1,12 +1,12 @@
 # Block Sets
 
-## Palm Logs, Planks & Other
+### Palm Logs, Planks & Other
 * Crafted like any other wood set craft, from Palm Trees, found in Beaches and Oasis.
 
-## Concrete, & Terracotta Tiles
+### Concrete, & Terracotta Tiles
 * Available for every Terracotta & Concrete Color
 
-## Stone Tiles
+### Stone Tiles
 * They get dirtier over time, clean them by right-clicking with a shovel.
 
 
@@ -15,22 +15,22 @@
 
 # World Gen Blocks
 
-## Geysers
+### Geysers
 * Extremely rare, found in stony and badland biomes in the overworld, and anywhere in the nether.
 
-## Sweet Berry Leaves
+### Sweet Berry Leaves
 * Like berry bushes, but leaves, found in taigas.
 
-## Scattered Leaves
+### Scattered Leaves
 * Functionally similar to Pink Petals, spawn in forest biomes.
 
-## Mossy Andesite
+### Mossy Andesite
 * Generates in rocky formations in swamps, or crafted using 1 Moss Block & 3 Andesite
 
-## Clear Quartz Growth & Clusters
+### Clear Quartz Growth & Clusters
 * Clear Quartz Growth has a rare chance of growing Clear Quartz Clusters on its sides, which drop Clear Quartz.
 
-## Grassy Dirt
+### Grassy Dirt
 * Generates in Forest Biomes.
 
 
@@ -40,19 +40,19 @@
 
 # Functional, Decorative, & Other Blocks
 
-## Coarse Dirt Path
+### Coarse Dirt Path
 * Made by Right Clicking a Dirt Path with a shovel.
 
-## Sand Path
+### Sand Path
 * Made by Right Clicking Sand with a shovel.
 
-## Cobbled Dirt
+### Cobbled Dirt
 * Crafted from 2 Cobblestone and 2 Dirt, Gives 4 Cobbled Dirt.
 
-## Sprinkler
+### Sprinkler
 * Sneak + Right Click to enable or disable.
 * Keeps Crops in a configurable range hydrated, and sustains farmland.
 * Small Chance to boost crop growth.
 
-## Quartz Lamp
+### Quartz Lamp
 * Another lamp block, nothing special.
