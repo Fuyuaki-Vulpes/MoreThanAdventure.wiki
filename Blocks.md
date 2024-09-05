@@ -3,12 +3,14 @@
 ### Palm Logs, Planks & Other
 * Crafted like any other wood set craft, from Palm Trees, found in Beaches and Oasis.
 
-### Concrete, & Terracotta Tiles
-* Available for every Terracotta & Concrete Color
+### Terracotta Tiles
+* Available for every Terracotta Color
 
 ### Stone Tiles
 * They get dirtier over time, clean them by right-clicking with a shovel.
 
+### Terracotta & Concrete full sets
+* now every Terracotta and Concrete blocks have Stair, Slab, and Wall variants.
 
 
 ***
