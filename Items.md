@@ -18,6 +18,8 @@
 ### Moonstone
 * A gemstone located in the Forest
 
+***
+
 # Upgrades
 
 ### Armament Upgrade
@@ -43,6 +45,8 @@
 ### Featherweight Upgrade
 * The Upgrade needed to make the Shadow Rogue's Set
 * Located at the Thief's Hideout in the Forest
+
+***
 
 # Food
 
