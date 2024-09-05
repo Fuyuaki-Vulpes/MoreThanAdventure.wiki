@@ -14,7 +14,7 @@ MTA adds some extra hostile, neutral, and passive creatures, which will spice up
 ***
 
 
-# Planned and Not Fully Implemented
+# Planned or Not Fully Implemented
 ## Wither Juggernaut
 * Mini Boss, slow, cannot be damaged unless stunned.
 * TNT and other Explosions stun it.
