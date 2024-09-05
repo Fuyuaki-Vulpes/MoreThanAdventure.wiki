@@ -9,7 +9,7 @@
 # Great Sentinel's set
 
 ### Great Sentinel's War Hammer
-*A slow but powerful Mace that has extreme knockback
+* A slow but powerful Mace that has extreme knockback
 
 ### Great Sentinel's Armor set
 * Having 1 piece of the armor set will give you the effects of heightened Resistance to Damage and Knockback
@@ -27,7 +27,7 @@
 # Mystic Mermaid's Set
 
 ### Mystic Mermaid's Trident
-*A Powerful Trident, give it Riptide and watch you tear through Monsters with no care 
+* A Powerful Trident, give it Riptide and watch you tear through Monsters with no care 
 
 ### Mystic Mermaid's Armor set
 * A single piece will make water travel far more friendly
@@ -54,7 +54,7 @@
 # Shadow Rogue's Set
 
 ### Shadow Rogue's Dagger
-*A short but very fast Weapon that can quickly dispatch foes
+* A short but very fast Weapon that can quickly dispatch foes
 
 ### Shadow Rogue's Armor Set
 * A single piece increases your Movement Speed
