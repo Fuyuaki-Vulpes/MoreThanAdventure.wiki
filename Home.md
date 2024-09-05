@@ -9,7 +9,7 @@
 > * Items _`missing link`_
 > * Animals _`missing link`_
 > * [Monster](https://github.com/Fuyuaki-Vulpes/MoreThanAdventure/wiki/Monsters)
-> * Weapons, Armor & Tools _`missing link`_
+> * [Weapons, Armor & Tools](https://github.com/Fuyuaki-Vulpes/MoreThanAdventure/wiki/Weapons,-Armor,-and-Tools)
 
 
 ## Planned Features:
