@@ -2,12 +2,12 @@ MTA adds some extra hostile, neutral, and passive creatures, which will spice up
 
 # Currently Added.
 
-## Yuki Onna
+### Yuki Onna
 * Spawns somewhat rarely in Snowy biomes.
 * Hits freeze you.
 * Has a special attack in which the Yuki Onna blows freezing air on you, setting you frozen for a small amount of time.
 
-## Fallen Samurai
+### Fallen Samurai
 * Skeleton Like mob that chases you and can leap and jump big distances. Very agile, rather weak.
 
 
@@ -15,7 +15,7 @@ MTA adds some extra hostile, neutral, and passive creatures, which will spice up
 
 
 # Planned or Not Fully Implemented
-## Wither Juggernaut
+### Wither Juggernaut
 * Mini Boss, slow, cannot be damaged unless stunned.
 * TNT and other Explosions stun it.
 
