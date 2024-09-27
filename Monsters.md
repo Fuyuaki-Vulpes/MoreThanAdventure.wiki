@@ -10,7 +10,9 @@ MTA adds some extra hostile, neutral, and passive creatures, which will spice up
 ### Fallen Samurai
 * Skeleton Like mob that chases you and can leap and jump big distances. Very agile, rather weak.
 
-
+### Icicle Creeper
+* Creeper Variant, applies Freezing and creates snow and ice nearby when exploding.
+* Immune to freezing.
 ***
 
 
